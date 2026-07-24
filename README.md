@@ -79,3 +79,19 @@ After phase 6, a retrospective block asks the five questions that actually chang
 
 ## Local development
 
+```bash
+npm install
+npm run dev
+```
+
+## Build & deploy
+
+```bash
+npm run build   # → dist/
+```
+
+Push to GitHub, import into Vercel — auto-detects Vite, no config changes needed. Every push to `main` redeploys.
+
+## Status
+
+Live, and actively used to run every subsequent project in this portfolio from idea to shipped build.
